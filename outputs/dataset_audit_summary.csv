@@ -1,0 +1,26 @@
+Column,Data Type,Unique Values,Missing Values
+age,float64,76,9
+bp,float64,10,12
+sg,float64,5,47
+al,float64,6,46
+su,float64,6,49
+rbc,str,2,152
+pc,str,2,65
+pcc,str,2,4
+ba,str,2,4
+bgr,float64,146,44
+bu,float64,118,19
+sc,float64,84,17
+sod,float64,34,87
+pot,float64,40,88
+hemo,float64,115,52
+pcv,float64,42,71
+wbcc,float64,89,106
+rbcc,float64,45,131
+htn,str,2,2
+dm,str,2,3
+cad,str,2,2
+appet,str,2,1
+pe,str,2,1
+ane,str,2,1
+class,str,2,0
